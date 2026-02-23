@@ -1,0 +1,200 @@
+/*=============================================
+=            Section main div            =
+=============================================*/
+
+
+
+/*==end main div  ======*/
+
+
+
+
+.main_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    & .main_todo_container {
+        margin: .5rem 0;
+        background-color: #eb00ff;
+        padding: 1rem 2rem 5rem;
+        border-radius: 2rem;
+        box-shadow: 0 0 40px 2px yellow;
+        max-height: auto;
+        min-height: 80vh;
+
+
+        /*=============================================
+=             main todo heading           =
+=============================================*/
+
+
+        & #todo_heading {
+            text-shadow: -2px 2px 1px yellow;
+            text-align: center;
+
+        }
+
+        /*=============================================
+=          start  input field block            =
+=============================================*/
+
+
+
+        & .input_text {
+            padding: 10px 20px;
+            background-color: black;
+            border: none;
+            border-radius: 10px;
+            outline: none;
+            color: white;
+            box-shadow: -2px 1px 2px 3px yellow;
+
+
+            &::placeholder {
+                color: white;
+                text-align: center;
+            }
+        }
+    }
+}
+
+
+#input_btn {
+    background-color: transparent;
+    border: 2px solid yellow;
+    padding: 11px;
+    font-size: 17px;
+    border-radius: 25px;
+    background-color: rgb(24, 24, 22);
+    color: yellow;
+    box-shadow: -2px 1px 2px 1px yellow;
+}
+
+#input_btn:hover {
+    box-shadow: inset 0 0 0 3px yellow;
+
+
+}
+
+.input_field {
+    display: flex;
+    align-items: center;
+    justify-content: safe;
+    flex-wrap: wrap;
+    gap: 3rem;
+    background-color: yellow;
+    border: 2px solid black;
+    padding: .5rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: -1px -1px 10px 5px yellow;
+
+}
+
+
+/*==end input field block  ======*/
+
+  /*=============================================
+=          start add todo block            =
+=============================================*/
+
+
+.todo_item {
+
+    & .pushTextContainer {
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 2rem;
+        margin-top: 1.5rem;
+        place-items: anchor-center;
+
+
+
+        & .pushTextPara {
+            width: 200px;
+            height: auto;
+            overflow-wrap: anywhere;
+        }
+
+        & .delete_btn {
+            width: 100px;
+            height: 40px;
+            background-color: transparent;
+            border: 2px solid yellow;
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 25px;
+            background-color: rgb(24, 24, 22);
+            color: yellow;
+
+            box-shadow: -2px 1px 2px 1px yellow;
+
+            &:hover {
+
+                box-shadow: inset 0 0 0 3px yellow;
+            }
+        }
+
+        #input_btn:hover {
+            box-shadow: inset 0 0 2px 3px yellow;
+
+
+        }
+
+    }
+}
+
+/*==end add todo block  ======*/
+
+
+/*==end main div  ======*/
+
+
+  /*=============================================
+=          start media query block            =
+=============================================*/
+
+@media (width<515px) {
+    .input_field {
+
+        gap: 3rem;
+
+    }
+
+}
+
+@media (width<476px) {
+
+    .input_field {
+
+
+        justify-content: start;
+        place-content: center;
+
+        gap: .5rem;
+
+
+        padding: .5rem 1.5rem;
+
+
+    }
+
+
+    .todo_item {
+
+        & .pushTextContainer {
+
+
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            place-items: first baseline;
+        }
+    }
+
+
+
+}
+
+/*==end media query block  ======*/
